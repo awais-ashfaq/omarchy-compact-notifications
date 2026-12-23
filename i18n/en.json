@@ -1,0 +1,29 @@
+{
+  "panel.title": "Notifications",
+  "panel.clearAll": "Clear all",
+  "panel.emptyTitle": "No notifications yet",
+  "panel.emptyHint": "Toasts auto-dismiss after 3s and appear here",
+  "panel.dndOn": "Do Not Disturb is on — new notifications go straight here",
+  "panel.dndTooltipOn": "Do Not Disturb: on (click to resume alerts)",
+  "panel.dndTooltipOff": "Do Not Disturb: off (click to silence alerts)",
+  "panel.removeItem": "Remove notification",
+  "panel.dismissToast": "Dismiss notification",
+  "tooltip.dnd": "Do Not Disturb (right-click to turn off)",
+  "tooltip.empty": "Notifications — no history yet",
+  "tooltip.unread": {
+    "one": "%1 unread notification",
+    "other": "%1 unread notifications"
+  },
+  "tooltip.history": {
+    "one": "%1 notification in history",
+    "other": "%1 notifications in history"
+  },
+  "time.justNow": "now",
+  "time.minutesAgo": "%1m ago",
+  "time.yesterday": "yesterday",
+  "toast.copyCode": "Copy code",
+  "toast.copyThisCode": "Copy %1",
+  "toast.redactedSummary": "Verification notification",
+  "toast.redactedBody": "[redacted]",
+  "toast.noneRecent": "No recent notifications"
+}

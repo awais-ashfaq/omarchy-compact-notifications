@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.awais-ashfaq.compact-notifications",
+  "name": "Compact Notifications",
+  "version": "1.0.0",
+  "author": "Awais Ashfaq",
+  "license": "MIT",
+  "description": "Compact 3-second notification toasts with an always-visible close button and a bar bell icon that opens your notification history panel.",
+  "kinds": [
+    "service",
+    "bar-widget"
+  ],
+  "keepLoaded": true,
+  "omarchy": {
+    "clonedFrom": "omarchy.notifications"
+  },
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Compact Notifications",
+    "description": "Notification bell with history panel and Do Not Disturb toggle",
+    "category": "Status",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
